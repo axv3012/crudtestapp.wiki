@@ -7,3 +7,5 @@ Development process:
 5. Open PR and add isaric as reviewer
 6. Fulfill PR comments (again 2 & 3)
 7. PR is approved and merged
+
+If there are any technical questions about the issue, please leave a comment on the issue.
