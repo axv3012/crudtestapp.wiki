@@ -6,4 +6,4 @@ Using java.util.Date
 - Now there are more choices than sql or util
 - For example the common choice now is to use Joda-Time which gives more detailed and easier information about Date and Time
 - I didn't use that yet, but when I would need more flexible information about Date and Time I would give it a try
-- I used java.util.Date because I am most familiar with it
+- I used java.util.Date because I am most familiar with
